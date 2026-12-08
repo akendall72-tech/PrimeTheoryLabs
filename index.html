@@ -206,11 +206,16 @@
                 </div>
               </div>
             </div>
+            <!-- Screenshot: the small image shows in the card; the link opens the large one (see the lightbox script at the bottom) -->
             <figure class="app-shot">
-              <div class="phone-frame">
-                <img src="/assets/img/apps/agri-barn-home.jpg" alt="The Agri-Barn home page: Reminders, the Crane, Inspection, Forklift, Safety and Fleet Centers, the Training and Support Centers and the Location Dashboard" width="560" height="1217" loading="lazy">
-              </div>
-              <figcaption class="caption muted">The home page, shown with a sample company.</figcaption>
+              <a class="phone-frame" href="/assets/img/apps/agri-barn-home-large.jpg" data-lightbox>
+                <img src="/assets/img/apps/agri-barn-home.jpg" alt="The Agri-Barn home page: Reminders, the Crane, Inspection, Forklift, Safety and Fleet Centers, the Training and Support Centers and the Location Dashboard" width="760" height="1652" loading="lazy">
+                <span class="shot-zoom" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="7" cy="7" r="5"/><path d="M11 11l3.5 3.5M7 4.8v4.4M4.8 7h4.4"/></svg>Enlarge</span>
+              </a>
+              <figcaption class="small muted">
+                <strong>The Agri-Barn home page.</strong> Reminders up top, then every Center a worker uses, and the Location Dashboard for admins.
+                Shown with a sample company.
+              </figcaption>
             </figure>
           </article>
 
@@ -330,6 +335,33 @@
     </div>
   </footer>
 
-  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <!-- Lightbox: opens a [data-lightbox] link's image over the page. Without JavaScript the link just opens the image. -->
+  <dialog class="lightbox" id="lightbox" aria-label="Screenshot">
+    <form method="dialog"><button class="lightbox-close" aria-label="Close">&times;</button></form>
+    <img src="" alt="">
+  </dialog>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    (function () {
+      var box = document.getElementById("lightbox");
+      if (!box || !box.showModal) return;
+      var big = box.querySelector("img");
+      document.querySelectorAll("[data-lightbox]").forEach(function (link) {
+        link.addEventListener("click", function (e) {
+          e.preventDefault();
+          big.src = link.href;
+          big.alt = link.querySelector("img").alt;
+          box.showModal();
+          box.scrollTop = 0;
+        });
+      });
+      // Click the dark area or the picture to close
+      box.addEventListener("click", function (e) {
+        if (e.target === box || e.target === big) box.close();
+      });
+    })();
+  </script>
 </body>
 </html>
