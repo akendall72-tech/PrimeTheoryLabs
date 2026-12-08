@@ -258,12 +258,6 @@ a:hover { text-decoration-thickness: 2px; }
   padding: var(--space-6);
 }
 .card h3 { margin-bottom: var(--space-2); }
-.card-placeholder {
-  background: transparent;
-  border-style: dashed;
-}
-.card-placeholder h3 { margin-top: var(--space-4); }
-
 @media (min-width: 900px) {
   .card-wide { grid-column: span 2; }
 }
@@ -310,6 +304,11 @@ a:hover { text-decoration-thickness: 2px; }
   font-weight: 600;
   color: var(--text-muted);
   background: var(--surface);
+}
+.tag-primary {
+  background: var(--brand-cobalt);
+  border-color: var(--brand-cobalt);
+  color: #FFFFFF;
 }
 
 /* App cards: copy an <article class="app-card"> block in index.html to add an app */
@@ -361,16 +360,27 @@ a:hover { text-decoration-thickness: 2px; }
   font-weight: 600;
   margin-bottom: var(--space-2);
 }
-.app-split {
-  display: grid;
-  gap: var(--space-6);
-  margin-top: var(--space-6);
+.app-card .link-sep { margin: 0 var(--space-2); color: var(--text-muted); }
+
+/* Featured product with a phone screenshot: icon | text | phone on wide screens */
+.app-card-featured .checklist { margin-top: var(--space-6); }
+.app-shot { margin: 0; justify-self: center; width: 100%; max-width: 240px; }
+@media (min-width: 640px) {
+  .app-shot { grid-column: 1 / -1; }
 }
-@media (min-width: 768px) {
-  .app-split { grid-template-columns: 1fr 1fr; gap: var(--space-12); }
+@media (min-width: 1024px) {
+  .app-card-featured:has(.app-shot) { grid-template-columns: 96px 1fr 240px; gap: var(--space-12) var(--space-6); }
+  .app-shot { grid-column: auto; position: sticky; top: calc(var(--header-h) + var(--space-6)); }
 }
-.app-split h4 { font-size: 16px; line-height: 26px; }
-.app-split .checklist { margin-top: var(--space-2); grid-template-columns: 1fr; }
+.phone-frame {
+  padding: 6px;
+  background: #0B0E12;
+  border: 1px solid #3A454E;
+  border-radius: 34px;
+  box-shadow: 0 24px 48px rgba(18, 26, 58, 0.22);
+}
+.phone-frame img { width: 100%; height: auto; border-radius: 28px; }
+.app-shot figcaption { margin-top: var(--space-2); text-align: center; }
 .app-cta {
   display: flex;
   flex-wrap: wrap;
@@ -482,33 +492,24 @@ a:hover { text-decoration-thickness: 2px; }
 .hero .lede { margin-top: var(--space-6); max-width: 34em; }
 .hero .button-row { margin-top: var(--space-12); }
 
-/* The "proof" card in the hero */
-.proof {
+/* The latest-release card in the hero */
+.hero-feature {
+  display: grid;
+  gap: var(--space-4);
   background: var(--surface-raised);
   border: 1px solid var(--grid-line);
   border-radius: var(--radius-md);
   padding: var(--space-6);
   box-shadow: 0 1px 2px rgba(18, 26, 58, 0.06), 0 16px 40px rgba(18, 26, 58, 0.08);
 }
-.proof dl {
-  display: grid;
-  grid-template-columns: max-content 1fr;
-  row-gap: var(--space-4);
+.hero-feature-app { display: flex; align-items: center; gap: var(--space-4); }
+.hero-feature-app img {
+  width: 64px;
+  height: 64px;
+  border-radius: var(--radius-icon);
+  box-shadow: 0 1px 2px rgba(18, 26, 58, 0.12), 0 6px 16px rgba(18, 26, 58, 0.10);
 }
-.proof dt {
-  padding-right: var(--space-6);
-  font-size: 14px;
-  line-height: 26px;
-  font-weight: 600;
-  color: var(--link);
-}
-/* A divider above every row but the first (dt and dd share a row) */
-.proof dd + dt,
-.proof dd + dt + dd {
-  border-top: 1px solid var(--grid-line);
-  padding-top: var(--space-4);
-}
-.proof .qed { color: var(--text); margin-left: 4px; }
+.hero-feature .button-row { margin-top: var(--space-2); }
 
 /* Contact band */
 .band {
@@ -544,7 +545,7 @@ a:hover { text-decoration-thickness: 2px; }
   display: grid;
   align-content: center;
 }
-.not-found .symbol {
+.not-found .code {
   font-size: clamp(96px, 20vw, 160px);
   line-height: 1;
   font-weight: 600;

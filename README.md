@@ -12,7 +12,7 @@ index.html              Home page (hero, services, apps, approach, contact)
 templates/page.html     Starting point for new pages (not linked or indexed)
 assets/css/site.css     All styles; brand tokens are at the top
 assets/img/             Logos, favicons, link-preview image
-assets/img/apps/        App icons for the Apps section
+assets/img/apps/        Product icons and screenshots
 CNAME                   Custom domain for GitHub Pages (don't delete)
 .nojekyll               Tells GitHub Pages to serve files as-is
 robots.txt, sitemap.xml Search engine hints
@@ -28,9 +28,13 @@ Then open http://localhost:8790. Use a local server rather than opening the file
 
 ## Common changes
 
-**Add an app.** In `index.html`, find the `APP CARD` comment in the Apps section, copy the whole `<article class="card app-card">` block, and edit it. Put the icon (a square PNG, 192px or larger) in `assets/img/apps/`. Apps stack one per row. Field Ready uses a fuller "featured" card (`app-card-featured`) with feature columns and an email button; copy that one instead for an app you want to promote.
+**Add a product.** In `index.html`, find the `APP CARD` comment in the Products section (`#apps`), copy a whole `<article class="card app-card">` block (Field Status is the simplest), and edit it. Put the icon (a square PNG, 192px or larger) in `assets/img/apps/`. Products stack one per row. Agri-Barn uses a fuller featured card (`app-card-featured`) with a phone screenshot (`app-shot`) beside it on wide screens; copy that one for a product you want to promote.
 
-**Add a service.** In the Services section of `index.html`, copy the `Custom iOS apps` card or replace the dashed "More to come" placeholder. Remove `card-wide` from a card if you don't want it to span two columns.
+**Change the hero's "Now on the App Store" card.** It sits at the top of `index.html` (`hero-feature`) and points at Agri-Barn. Swap the icon, name, text and links when there's newer news.
+
+**Change a beta to released.** Replace `<span class="tag">Now in beta</span>` with `<span class="tag tag-primary">On the App Store</span>` and add an App Store link.
+
+**Add a service.** In the Services section of `index.html`, copy one of the three service cards. The grid fits three across on desktop and reflows on its own; add `card-wide` to a card to make it span two columns.
 
 **Change the contact email.** The address (andrew@primetheorylabs.com) appears in the Contact section and the `"email"` line near the top of `index.html`, and in the footer of every page (`index.html`, `404.html`, `templates/page.html`). Search for it and replace each one.
 
