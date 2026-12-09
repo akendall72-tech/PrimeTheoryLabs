@@ -30,9 +30,9 @@ Then open http://localhost:8790. Use a local server rather than opening the file
 
 **Add a product.** In `index.html`, find the `APP CARD` comment in the Products section (`#apps`), copy a whole `<article class="card app-card">` block (Home Schedule is the simple one), and edit it. Put the icon (a square PNG, 192px or larger) in `assets/img/apps/`. Products stack one per row.
 
-Agri-Barn and FieldStatus Pro use a fuller featured card (`app-card-featured`) with a phone screenshot (`app-shot`) beside it on wide screens; copy one of those for a product you want to promote. Set `--app-accent` in the card's `style` to the app's main color for the soft glow behind the phone. FieldStatus Pro also has a row of screenshots (`shot-gallery`); add or remove `<li>` items in it freely.
+Agri-Barn and FieldStatus Pro use a fuller featured card (`app-card-featured`) with a phone screenshot (`app-shot`) beside it on wide screens; copy one of those for a product you want to promote. Set `--app-accent` in the card's `style` to the app's main color for the soft glow behind the phone.
 
-**Change a product screenshot.** Each screenshot has two files in `assets/img/apps/`: a smaller copy shown on the page (760px wide beside the card, 480px in a screenshot row, for example `agri-barn-home.jpg`) and the full-size phone screenshot (`agri-barn-home-large.jpg`) that opens when someone clicks or taps it. Update the `width` and `height` on the `<img>` if the shape changes. Links with the same `data-lightbox` name form a set the viewer's arrows step through, and `data-caption` is the title shown above the picture.
+**Change a product screenshot.** Each screenshot has two files in `assets/img/apps/`: a 760px-wide copy shown in the card (for example `agri-barn-home.jpg`) and the full-size phone screenshot (`agri-barn-home-large.jpg`) that opens when someone clicks or taps it. Update the `width` and `height` on the `<img>` if the shape changes. Links with the same `data-lightbox` name form a set the viewer's arrows step through, and `data-caption` is the title shown above the picture.
 
 **Change the hero's "Now on the App Store" card.** It sits at the top of `index.html` (`hero-feature`) and lists each app on the App Store, newest first. Copy a `<li class="hero-app">` to add one, and move the `New` tag to the latest release.
 

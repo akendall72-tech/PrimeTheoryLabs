@@ -249,7 +249,6 @@ a:hover { text-decoration-thickness: 2px; }
 }
 .button-secondary:hover { background: var(--surface-raised); }
 .button-row { display: flex; flex-wrap: wrap; gap: var(--space-4); }
-.button-sm { min-height: 36px; padding: 0 14px; font-size: 14px; border-radius: 10px; }
 
 /* Cards */
 .card {
@@ -495,7 +494,7 @@ a.phone-frame:focus-visible { outline: 2px solid var(--brand-cobalt); outline-of
 /* "Better with ..." link to a companion product */
 .better-with {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   gap: var(--space-4);
   margin-top: var(--space-6);
   padding: var(--space-4);
@@ -511,37 +510,6 @@ a.phone-frame:focus-visible { outline: 2px solid var(--brand-cobalt); outline-of
 .better-with:hover { border-color: var(--link); }
 .better-with img { flex-shrink: 0; width: 40px; height: 40px; border-radius: var(--radius-icon); }
 .better-with strong { color: var(--text); font-weight: 600; }
-
-/* A row of screenshots under a featured product; scrolls sideways when it doesn't fit */
-.shot-gallery {
-  grid-column: 1 / -1;
-  min-width: 0;
-  padding: var(--space-6) var(--space-6) var(--space-2);
-  background: var(--surface);
-  border: 1px solid var(--grid-line);
-  border-radius: var(--radius-md);
-}
-.shot-gallery-title { font-weight: 600; margin-bottom: var(--space-4); }
-.shot-strip {
-  list-style: none;
-  margin: 0 calc(var(--space-6) * -1);
-  padding: var(--space-2) var(--space-6) var(--space-6);
-  display: grid;
-  grid-auto-flow: column;
-  grid-auto-columns: 56%;
-  gap: 20px;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  scroll-padding: 0 var(--space-6);
-  scrollbar-width: thin;
-}
-@media (min-width: 640px) {
-  .shot-strip { grid-auto-columns: minmax(168px, 1fr); }
-}
-.shot-strip li { scroll-snap-align: start; text-align: center; }
-.shot-strip .phone-frame { padding: 5px; border-radius: 30px; box-shadow: 0 12px 28px rgba(18, 26, 58, 0.18); }
-.shot-strip .phone-frame img { border-radius: 25px; }
-.shot-strip p { margin-top: var(--space-4); font-weight: 600; }
 
 .app-cta {
   display: flex;
@@ -667,7 +635,7 @@ a.phone-frame:focus-visible { outline: 2px solid var(--brand-cobalt); outline-of
 .hero-apps { list-style: none; padding: 0; }
 .hero-app {
   display: grid;
-  grid-template-columns: 56px 1fr auto;
+  grid-template-columns: 72px 1fr auto;
   align-items: center;
   gap: var(--space-4);
   padding: var(--space-4) 0;
@@ -675,8 +643,8 @@ a.phone-frame:focus-visible { outline: 2px solid var(--brand-cobalt); outline-of
 .hero-app + .hero-app { border-top: 1px solid var(--grid-line); }
 .hero-app:first-child { padding-top: var(--space-2); }
 .hero-app img {
-  width: 56px;
-  height: 56px;
+  width: 72px;
+  height: 72px;
   border-radius: var(--radius-icon);
   box-shadow: 0 1px 2px rgba(18, 26, 58, 0.12), 0 6px 16px rgba(18, 26, 58, 0.10);
 }
@@ -684,11 +652,25 @@ a.phone-frame:focus-visible { outline: 2px solid var(--brand-cobalt); outline-of
 .hero-app-name { font-size: 18px; line-height: 26px; font-weight: 600; }
 .hero-app-name .tag { margin-left: 6px; vertical-align: 2px; }
 .nowrap { white-space: nowrap; }
+
+/* Small "Get" capsule, like the App Store's */
+.get-pill {
+  padding: 4px 16px;
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--link);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.get-pill:hover { background: var(--brand-cobalt); color: #FFFFFF; }
+
 @media (max-width: 479px) {
-  .hero-app { grid-template-columns: 48px 1fr auto; gap: 12px; }
-  .hero-app img { width: 48px; height: 48px; }
+  .hero-app { grid-template-columns: 60px 1fr auto; gap: 12px; }
+  .hero-app img { width: 60px; height: 60px; }
   .hero-app-name { font-size: 16px; line-height: 24px; }
-  .hero-app .button-sm { padding: 0 12px; }
+  .get-pill { padding: 4px 12px; }
 }
 
 /* Contact band */
