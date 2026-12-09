@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Prime Theory Labs | iOS apps, SaaS and websites</title>
-  <meta name="description" content="Prime Theory Labs LLC builds custom iPhone and iPad apps, SaaS platforms and websites. Makers of Agri-Barn, the work app for equipment dealers.">
+  <meta name="description" content="Prime Theory Labs LLC builds custom iPhone and iPad apps, SaaS platforms and websites. Makers of Agri-Barn and FieldStatus Pro, apps for equipment dealers and the farms they serve.">
   <link rel="canonical" href="https://primetheorylabs.com/">
 
   <!-- Link previews (iMessage, Slack, social) -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Prime Theory Labs">
   <meta property="og:title" content="Prime Theory Labs | iOS apps, SaaS and websites">
-  <meta property="og:description" content="Custom iPhone and iPad apps, SaaS platforms and websites. Makers of Agri-Barn, the work app for equipment dealers.">
+  <meta property="og:description" content="Custom iPhone and iPad apps, SaaS platforms and websites. Makers of Agri-Barn and FieldStatus Pro, apps for equipment dealers and the farms they serve.">
   <meta property="og:url" content="https://primetheorylabs.com/">
   <meta property="og:image" content="https://primetheorylabs.com/assets/img/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -84,21 +84,31 @@
           </div>
         </div>
 
-        <!-- Latest release. Swap this card when there's newer news. -->
+        <!-- Apps on the App Store. Newest first; add or swap a <li> when there's a new release. -->
         <aside class="hero-feature" aria-labelledby="hero-feature-title">
-          <p><span class="tag tag-primary">Now on the App Store</span></p>
-          <div class="hero-feature-app">
-            <img src="/assets/img/apps/agri-barn.png" alt="" width="64" height="64">
-            <div>
-              <h2 id="hero-feature-title" class="title-2">Agri-Barn</h2>
-              <p class="small muted">The work app for equipment dealers</p>
-            </div>
+          <div class="hero-feature-head">
+            <span class="tag tag-primary">Now on the App Store</span>
+            <h2 id="hero-feature-title" class="visually-hidden">Our apps on the App Store</h2>
           </div>
-          <p class="muted">Training, certifications, safety, cranes, forklifts and the fleet, for everyone at every location, in one app and on the web.</p>
-          <div class="button-row">
-            <a class="button button-primary" href="https://apps.apple.com/app/agri-barn/id6837442132" target="_blank" rel="noopener">View on the App Store <span aria-hidden="true">↗</span></a>
-            <a class="button button-secondary" href="#agri-barn">Learn more</a>
-          </div>
+          <ul class="hero-apps">
+            <li class="hero-app">
+              <img src="/assets/img/apps/field-status.png" alt="" width="56" height="56">
+              <div class="hero-app-text">
+                <p class="hero-app-name"><span class="nowrap">FieldStatus Pro</span> <span class="tag tag-new">New</span></p>
+                <p class="small muted">Equipment inspections and maintenance</p>
+              </div>
+              <a class="button button-secondary button-sm" href="https://apps.apple.com/app/fieldstatus-pro/id6842179506" target="_blank" rel="noopener" aria-label="FieldStatus Pro on the App Store">Get <span aria-hidden="true">↗</span></a>
+            </li>
+            <li class="hero-app">
+              <img src="/assets/img/apps/agri-barn.png" alt="" width="56" height="56">
+              <div class="hero-app-text">
+                <p class="hero-app-name">Agri-Barn</p>
+                <p class="small muted">The work app for equipment dealers</p>
+              </div>
+              <a class="button button-secondary button-sm" href="https://apps.apple.com/app/agri-barn/id6837442132" target="_blank" rel="noopener" aria-label="Agri-Barn on the App Store">Get <span aria-hidden="true">↗</span></a>
+            </li>
+          </ul>
+          <p class="small muted">Built for equipment dealers and the farms they serve, and better together. <a href="#apps">See how they work</a></p>
         </aside>
       </div>
     </section>
@@ -161,7 +171,7 @@
 
         <div class="app-list">
           <!-- FEATURED PRODUCT: Agri-Barn. A fuller card with a screenshot and calls to action. -->
-          <article id="agri-barn" class="card app-card app-card-featured" aria-labelledby="agri-barn-title">
+          <article id="agri-barn" class="card app-card app-card-featured" style="--app-accent: #C8202F" aria-labelledby="agri-barn-title">
             <img class="app-icon" src="/assets/img/apps/agri-barn.png" alt="Agri-Barn app icon" width="96" height="96" loading="lazy">
             <div>
               <p class="eyebrow">For equipment dealerships</p>
@@ -208,7 +218,7 @@
             </div>
             <!-- Screenshot: the small image shows in the card; the link opens the large one (see the lightbox script at the bottom) -->
             <figure class="app-shot">
-              <a class="phone-frame" href="/assets/img/apps/agri-barn-home-large.jpg" data-lightbox>
+              <a class="phone-frame" href="/assets/img/apps/agri-barn-home-large.jpg" data-lightbox="agri-barn" data-caption="The Agri-Barn home page">
                 <img src="/assets/img/apps/agri-barn-home.jpg" alt="The Agri-Barn home page: Reminders, the Crane, Inspection, Forklift, Safety and Fleet Centers, the Training and Support Centers and the Location Dashboard" width="760" height="1652" loading="lazy">
                 <span class="shot-zoom" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="7" cy="7" r="5"/><path d="M11 11l3.5 3.5M7 4.8v4.4M4.8 7h4.4"/></svg>Enlarge</span>
               </a>
@@ -219,28 +229,112 @@
             </figure>
           </article>
 
-          <!-- APP CARD: copy this whole <article> to add another product. Icon goes in /assets/img/apps/ -->
-          <article id="field-status" class="card app-card" aria-labelledby="field-status-title">
-            <img class="app-icon" src="/assets/img/apps/field-status.png" alt="Field Status app icon" width="96" height="96" loading="lazy">
+          <!-- FEATURED PRODUCT: FieldStatus Pro. Same layout as Agri-Barn, plus a row of screenshots (shot-gallery). -->
+          <article id="field-status" class="card app-card app-card-featured" style="--app-accent: #1F9D55" aria-labelledby="field-status-title">
+            <img class="app-icon" src="/assets/img/apps/field-status.png" alt="FieldStatus Pro app icon" width="96" height="96" loading="lazy">
             <div>
+              <p class="eyebrow">For equipment dealers and the farms they serve</p>
               <div class="app-meta">
-                <h3 id="field-status-title" class="title-2">Field Status</h3>
-                <span class="tag">Now in beta</span>
+                <h3 id="field-status-title" class="title-2">FieldStatus Pro</h3>
+                <span class="tag tag-primary">New on the App Store</span>
               </div>
+              <p class="app-pitch">Every machine ready before the season.</p>
               <p class="muted">
-                Inspections and maintenance for equipment dealers and the farms they serve. Technicians work through a preseason
-                inspection of each machine and its precision technology and finish with a signed PDF report, then Field Status
-                tracks maintenance and weekly checks between seasons. It works on its own or alongside Agri-Barn.
+                FieldStatus Pro walks a technician through a preseason inspection of each machine and its precision technology
+                on an iPhone or iPad, works out whether it's ready, and turns it into a signed PDF report for the customer.
+                Between seasons it keeps track of each machine's maintenance and a short weekly check, and the farm gets its
+                own login to see its machines, reports and what's coming due.
               </p>
-              <p class="app-link">
-                <a href="https://fieldstatus.agri-barn.com/guide.html" target="_blank" rel="noopener">See how it works <span aria-hidden="true">↗</span></a>
-                <span class="link-sep" aria-hidden="true">·</span>
-                <a href="mailto:andrew@primetheorylabs.com?subject=Field%20Status">Interested? Email Andrew</a>
-              </p>
+
+              <ul class="app-features">
+                <li><strong>Forms that fit the machine</strong><span>Each machine's profile picks the form and only the checks it needs.</span></li>
+                <li><strong>Guided checks</strong><span>Why it matters, how to check and what good looks like, with notes and photos.</span></li>
+                <li><strong>Readiness, never a score</strong><span>Ready, Ready with Recommendations, Incomplete or Not Ready, by fixed rules.</span></li>
+                <li><strong>Signed PDF reports</strong><span>Your logo, the machine's profile, every check, the findings and the photos.</span></li>
+                <li><strong>Maintenance rings</strong><span>Each item fills by hours, miles or months: orange when due soon, red when overdue.</span></li>
+                <li><strong>Weekly checks</strong><span>A quick walk-around. The store hears only about problems.</span></li>
+                <li><strong>Customers in the loop</strong><span>Their machines, reports and maintenance, in the app and on the web.</span></li>
+                <li><strong>Subscriptions and offers</strong><span>Renewals tracked, concerns flagged, offers sent and interest followed up.</span></li>
+              </ul>
+
+              <ul class="checklist">
+                <li>Each dealer's customers and records stay its own</li>
+                <li>Works with no signal, synced when it's back</li>
+                <li>iPhone, iPad and the web, for farms too</li>
+                <li>Free on the App Store; your dealer sets up logins</li>
+              </ul>
+
+              <a class="better-with" href="#agri-barn">
+                <img src="/assets/img/apps/agri-barn.png" alt="" width="40" height="40" loading="lazy">
+                <span>
+                  <strong>Better with Agri-Barn.</strong>
+                  Staff open FieldStatus Pro from Agri-Barn, already signed in at their store. Agri-Barn decides who gets in,
+                  and someone who leaves loses access at once.
+                </span>
+              </a>
+
+              <div class="app-cta">
+                <div>
+                  <p class="app-cta-title">Bring FieldStatus Pro to your dealership</p>
+                  <p class="small muted">Ask about pricing or a walkthrough with your own machines: <a href="mailto:andrew@primetheorylabs.com?subject=FieldStatus%20Pro">andrew@<wbr>primetheorylabs.com</a></p>
+                </div>
+                <div class="button-row">
+                  <a class="button button-primary" href="https://apps.apple.com/app/fieldstatus-pro/id6842179506" target="_blank" rel="noopener">View on the App Store <span aria-hidden="true">↗</span></a>
+                  <a class="button button-secondary" href="https://fieldstatus.agri-barn.com/guide.html" target="_blank" rel="noopener">See how it works <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </div>
+            <figure class="app-shot">
+              <a class="phone-frame" href="/assets/img/apps/field-status-01-home-large.jpg" data-lightbox="field-status" data-caption="The FieldStatus Pro home page">
+                <img src="/assets/img/apps/field-status-01-home.jpg" alt="The FieldStatus Pro home page: Start New Inspection, the inspection to continue, and the inspections, machines not ready and maintenance at a glance" width="760" height="1652" loading="lazy">
+                <span class="shot-zoom" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="7" cy="7" r="5"/><path d="M11 11l3.5 3.5M7 4.8v4.4M4.8 7h4.4"/></svg>Enlarge</span>
+              </a>
+              <figcaption class="small muted">
+                <strong>The FieldStatus Pro home page.</strong> Start an inspection, pick up where you left off, and see what needs attention.
+                Shown with a sample dealer.
+              </figcaption>
+            </figure>
+
+            <!-- Screenshot row: each opens in the lightbox, and the arrows step through them -->
+            <div class="shot-gallery">
+              <p class="shot-gallery-title">Screen by screen</p>
+              <ul class="shot-strip" aria-label="FieldStatus Pro screenshots">
+                <li>
+                  <a class="phone-frame" href="/assets/img/apps/field-status-02-readiness-large.jpg" data-lightbox="field-status" data-caption="Readiness, worked out as the checks go in">
+                    <img src="/assets/img/apps/field-status-02-readiness.jpg" alt="A draft inspection marked Not Ready, with the failed check, the checks still to record and subscription concerns" width="480" height="1043" loading="lazy">
+                  </a>
+                  <p class="small">Readiness, worked out as the checks go in</p>
+                </li>
+                <li>
+                  <a class="phone-frame" href="/assets/img/apps/field-status-03-guided-check-large.jpg" data-lightbox="field-status" data-caption="Every check guided, step by step">
+                    <img src="/assets/img/apps/field-status-03-guided-check.jpg" alt="A guided check for receiver and antenna mounting: why it matters, how to check and what good looks like" width="480" height="1043" loading="lazy">
+                  </a>
+                  <p class="small">Every check guided, step by step</p>
+                </li>
+                <li>
+                  <a class="phone-frame" href="/assets/img/apps/field-status-04-maintenance-large.jpg" data-lightbox="field-status" data-caption="Maintenance due across every machine">
+                    <img src="/assets/img/apps/field-status-04-maintenance.jpg" alt="The Maintenance tab: items due soon or overdue first, then each machine with its most urgent ring" width="480" height="1043" loading="lazy">
+                  </a>
+                  <p class="small">Maintenance due across every machine</p>
+                </li>
+                <li>
+                  <a class="phone-frame" href="/assets/img/apps/field-status-05-machine-maintenance-large.jpg" data-lightbox="field-status" data-caption="Each machine's meters and rings">
+                    <img src="/assets/img/apps/field-status-05-machine-maintenance.jpg" alt="A tractor's page with engine hours, Update Readings, and maintenance rings for oil, fuel filters and grease points" width="480" height="1043" loading="lazy">
+                  </a>
+                  <p class="small">Each machine's meters and rings</p>
+                </li>
+                <li>
+                  <a class="phone-frame" href="/assets/img/apps/field-status-06-weekly-check-large.jpg" data-lightbox="field-status" data-caption="The weekly walk-around">
+                    <img src="/assets/img/apps/field-status-06-weekly-check.jpg" alt="A weekly check: engine hours first, then each walk-around check answered OK, Problem or N/A" width="480" height="1043" loading="lazy">
+                  </a>
+                  <p class="small">The weekly walk-around</p>
+                </li>
+              </ul>
             </div>
           </article>
 
-          <article class="card app-card" aria-labelledby="home-schedule-title">
+          <!-- APP CARD: copy this whole <article> to add a product with a simple card. Icon goes in /assets/img/apps/ -->
+          <article id="home-schedule" class="card app-card" aria-labelledby="home-schedule-title">
             <img class="app-icon" src="/assets/img/apps/home-schedule.png" alt="Home Schedule app icon" width="96" height="96" loading="lazy">
             <div>
               <div class="app-meta">
@@ -249,8 +343,8 @@
               </div>
               <p class="muted">One place to run the house: shared calendars, meals, chores and bills for everyone under your roof.</p>
               <ul class="app-features">
-                <li><strong>Shared calendars</strong><span>Invite your family, overlay calendars, and keep private ones just for you.</span></li>
-                <li><strong>Game day</strong><span>Holidays, plus every NFL and NBA game for the teams you follow, built in.</span></li>
+                <li><strong>Today at a glance</strong><span>Home shows today's plans, dinner, chores left and the shopping list in one place.</span></li>
+                <li><strong>Shared calendars</strong><span>Invite your family, overlay calendars, keep private ones just for you, with holidays built in.</span></li>
                 <li><strong>Recipes to groceries</strong><span>Save recipes from any site, plan two weeks of meals, and get the shopping list automatically.</span></li>
                 <li><strong>Chores</strong><span>A cleaning schedule by room, with today's chores and the week at a glance.</span></li>
                 <li><strong>Bills and income</strong><span>See the month's bills, mark them paid, and know what's left once they're covered.</span></li>
@@ -335,10 +429,17 @@
     </div>
   </footer>
 
-  <!-- Lightbox: opens a [data-lightbox] link's image over the page. Without JavaScript the link just opens the image. -->
+  <!-- Lightbox: opens a [data-lightbox] link's image over the page. Links with the same data-lightbox
+       value form a set the arrows step through; data-caption is shown above. Without JavaScript the link opens the image. -->
   <dialog class="lightbox" id="lightbox" aria-label="Screenshot">
+    <p class="lightbox-caption" aria-live="polite"></p>
     <form method="dialog"><button class="lightbox-close" aria-label="Close">&times;</button></form>
     <img src="" alt="">
+    <div class="lightbox-nav">
+      <button type="button" class="lightbox-prev" aria-label="Previous screenshot">&lsaquo;</button>
+      <span class="lightbox-count"></span>
+      <button type="button" class="lightbox-next" aria-label="Next screenshot">&rsaquo;</button>
+    </div>
   </dialog>
 
   <script>
@@ -348,14 +449,39 @@
       var box = document.getElementById("lightbox");
       if (!box || !box.showModal) return;
       var big = box.querySelector("img");
-      document.querySelectorAll("[data-lightbox]").forEach(function (link) {
+      var caption = box.querySelector(".lightbox-caption");
+      var nav = box.querySelector(".lightbox-nav");
+      var count = box.querySelector(".lightbox-count");
+      var links = Array.prototype.slice.call(document.querySelectorAll("[data-lightbox]"));
+      var set = [], index = 0;
+
+      function show(i) {
+        index = (i + set.length) % set.length;
+        var link = set[index];
+        big.src = link.href;
+        big.alt = link.querySelector("img").alt;
+        caption.textContent = link.getAttribute("data-caption") || "";
+        count.textContent = (index + 1) + " of " + set.length;
+        nav.hidden = set.length < 2;
+        box.scrollTop = 0;
+      }
+
+      links.forEach(function (link) {
         link.addEventListener("click", function (e) {
           e.preventDefault();
-          big.src = link.href;
-          big.alt = link.querySelector("img").alt;
+          var name = link.getAttribute("data-lightbox");
+          set = links.filter(function (l) { return l.getAttribute("data-lightbox") === name; });
+          show(set.indexOf(link));
           box.showModal();
-          box.scrollTop = 0;
         });
+      });
+
+      box.querySelector(".lightbox-prev").addEventListener("click", function () { show(index - 1); });
+      box.querySelector(".lightbox-next").addEventListener("click", function () { show(index + 1); });
+      box.addEventListener("keydown", function (e) {
+        if (set.length < 2) return;
+        if (e.key === "ArrowLeft") { e.preventDefault(); show(index - 1); }
+        if (e.key === "ArrowRight") { e.preventDefault(); show(index + 1); }
       });
       // Click the dark area or the picture to close
       box.addEventListener("click", function (e) {
